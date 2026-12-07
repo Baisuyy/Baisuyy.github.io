@@ -1,13 +1,15 @@
 # ----------------------------------------
 # Butterfly Theme Configuration
+# 可丽堡堡的小屋 · 视觉定制
 # ----------------------------------------
 
-# Inject
-inject:
-  head:
-  bottom:
+# 导航
+nav:
+  logo: /images/logo.svg
+  display_title: true
+  display_post_title: true
+  fixed: true
 
-# Menu
 menu:
   首页: / || fas fa-home
   归档: /archives/ || fas fa-archive
@@ -15,127 +17,243 @@ menu:
   标签: /tags/ || fas fa-tags
   关于: /about/ || fas fa-user
 
-# Enable/Disable menu shift animation
 menu_settings:
   animation: true
 
-# Favicon - 简化配置，直接使用字符串路径
-favicon: /images/favicon.png
+# 代码块
+code_blocks:
+  theme: darker
+  macStyle: true
+  height_limit: false
+  word_wrap: false
+  copy: true
+  language: true
+  shrink: false
+  fullpage: false
 
-# Avatar - 使用上传的图片
+# 社交
+social:
+  fab fa-github: 'https://github.com/Baisuyy || GitHub || "#181717"'
+
+# 图片
+favicon: /images/logo.svg
+
 avatar:
-  img: /images/avatar.png
+  img: /images/avatar-400.png
   effect: true
 
-# Default cover
-default_cover: /images/avatar.png
+disable_top_img: false
+default_top_img: /images/banner.svg
+index_img: /images/banner.svg
+archive_img: /images/banner.svg
+tag_img: /images/banner.svg
+category_img: /images/banner.svg
+footer_img: false
 
-# Code
-highlight_theme: one-dark
+# 页面背景交给 custom.css 处理
+background:
 
-# Social
-social:
-  GitHub: https://github.com/Baisuyy || fab fa-github
-  Email: mailto:your@email.com || fas fa-envelope
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+    - /images/cover.svg
 
-# Search
-search:
+# 首页
+index_site_info_top: 44%
+index_top_img_height: 76vh
+
+subtitle:
   enable: true
-  service: hexo-generator-search
-  preload: true
+  effect: true
+  typed_option: 'typeSpeed: 80, backSpeed: 40, backDelay: 1800, loop: true'
+  source: false
+  sub:
+    - 'Tech | Life | Random'
+    - '记录技术，也记录生活'
+    - 'Stay hungry, stay foolish.'
 
-# Pagination
-pagination:
+index_layout: 3
+index_post_content:
+  method: 2
+  length: 260
+
+# 文章信息
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: true
+    tags: false
+    label: true
+  post:
+    position: left
+    date_type: both
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+
+# 目录
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+  style_simple: false
+  scroll_percent: true
+
+post_copyright:
   enable: true
-  per_page: 10
+  decode: false
+  author_href: https://github.com/Baisuyy
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-# Related posts
-related_posts:
+related_post:
   enable: true
   limit: 6
-  dateType: created
+  date_type: created
 
-# Math
-math:
-  enable: false
+post_pagination: 1
 
-# Disqus
-disqus:
-  enable: false
+# 页脚
+footer:
+  nav:
+  owner:
+    enable: true
+    since: 2026
+  copyright:
+    enable: true
+    version: false
+  custom_text: 用文字记录技术与生活
 
-# Waline
-waline:
-  enable: false
-
-# Analytics
-busuanzi:
+# 侧栏
+aside:
   enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: Android · 逆向 · 开源
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Follow Me
+      link: https://github.com/Baisuyy
+  card_announcement:
+    enable: true
+    content: 欢迎来到可丽堡堡的小屋，这里记录技术、生活与一些随机想法。
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+  card_tags:
+    enable: true
+    limit: 40
+    color: false
+    orderby: random
+    order: 1
+  card_archives:
+    enable: true
+    type: monthly
+    format: MMMM YYYY
+    order: -1
+    limit: 8
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    runtime_date: '2026/08/09 12:00:00'
 
-# Share
-addthis:
-  enable: false
-
-# Dark mode
+# 深色模式：跟随系统
 darkmode:
   enable: true
   button: true
+  autoChangeMode: 1
 
-# Reading progress
-reading_progress:
+# 阅读模式与右侧按钮
+readmode: true
+rightside_scroll_percent: true
+rightside_config_animation: true
+
+# 锚点
+anchor:
+  auto_update: true
+  click_to_scroll: true
+
+# 复制
+copy:
   enable: true
-  color: '#37c6c0'
-  height: 2px
+  copyright:
+    enable: false
+    limit_count: 150
 
-# Back to top
-back2top:
+# 站点统计
+busuanzi:
+  site_uv: true
+  site_pv: true
+  page_pv: true
+
+# 主题色
+theme_color:
   enable: true
+  main: "#0E9F8A"
+  paginator: "#0E9F8A"
+  button_hover: "#0B7F6F"
+  text_selection: "#B9E8DF"
+  link_color: "#0B7F6F"
+  meta_color: "#7C8B87"
+  hr_color: "#CFE9E3"
+  code_foreground: "#0B7F6F"
+  code_background: "rgba(14, 159, 138, .07)"
+  toc_color: "#0E9F8A"
+  blockquote_padding_color: "#0E9F8A"
+  blockquote_background_color: "#0E9F8A"
+  scrollbar_color: "#8FD8CB"
+  meta_theme_color_light: "ffffff"
+  meta_theme_color_dark: "#0d0d0d"
 
-# Scrollbar
-scrollbar:
-  enable: true
-
-# Lightbox
-lightbox:
-  enable: true
-
-# Medium zoom
-medium_zoom:
-  enable: true
-
-# Lazyload
-lazyload:
-  enable: true
-  field: site
-  placeholder:
-  blur: false
-
-# Pjax
+# 界面与动效
+rounded_corners_ui: true
+text_align_justify: false
+mask:
+  header: true
+  footer: true
+preloader:
+  enable: false
+enter_transitions: true
+display_mode: light
 pjax:
   enable: true
 
-# Font
+lightbox: fancybox
+
+# 字体：优先系统字体，避免外部字体加载阻塞
 font:
-  global:
-    external: true
-    family: Noto Serif SC
-    size: 16px
-  title:
-    external: true
-    family: Ma Shan Zheng
-  logo:
-    external: true
-    family: Ma Shan Zheng
-  code:
-    external: true
-    family: JetBrains Mono
+  global_font_size: 16px
+  code_font_size: 14px
+  font_family: '-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif'
+  code_font_family: '"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace'
 
-# CDN
-cdn:
-  enable: true
+blog_title_font:
+  font_link:
+  font_family: '"STKaiti", "KaiTi", "Kaiti SC", "Noto Serif SC", serif'
 
-# Custom CSS/JS
-css:
-  - /css/custom.css
-
-scripts:
-  - /js/custom.js
+# 注入自定义样式
+inject:
+  head:
+    - '<meta name="theme-color" content="#0E9F8A">'
+    - '<link rel="stylesheet" href="/css/custom.css">'
+  bottom:

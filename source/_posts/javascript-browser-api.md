@@ -4,6 +4,8 @@ date: 2026-12-07 11:00:00
 tags: [JavaScript, 浏览器, 前端基础]
 categories: [tech]
 description: 整理 DOM、事件、存储、网络、观察者、文件与剪贴板等常用浏览器 API 的写法、参数与坑点。
+cover: /images/cover-js.svg
+top_img: /images/banner.svg
 ---
 
 浏览器提供了大量开箱即用的 API：操作 DOM、监听事件、读写存储、发送请求、观察元素变化……本文按使用频率整理它们的写法、关键参数和常见坑，代码可以直接拿去改。

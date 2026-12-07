@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="js-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#072824"/>
+      <stop offset="0.55" stop-color="#0d463e"/>
+      <stop offset="1" stop-color="#061b19"/>
+    </linearGradient>
+    <radialGradient id="js-glow" cx="0.18" cy="0.14" r="0.6">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="js-warm" cx="0.9" cy="0.9" r="0.5">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="js-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#js-bg)"/>
+  <rect width="800" height="450" fill="url(#js-grid)"/>
+  <rect width="800" height="450" fill="url(#js-glow)"/>
+  <rect width="800" height="450" fill="url(#js-warm)"/>
+
+  <g>
+    <rect x="176" y="110" width="448" height="238" rx="18" fill="#061210" fill-opacity="0.55" stroke="#5eead4" stroke-opacity="0.22" stroke-width="1.5"/>
+    <line x1="176" y1="154" x2="624" y2="154" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="204" cy="132" r="5" fill="#f87171" fill-opacity="0.8"/>
+    <circle cx="224" cy="132" r="5" fill="#fbbf24" fill-opacity="0.8"/>
+    <circle cx="244" cy="132" r="5" fill="#34d399" fill-opacity="0.8"/>
+  </g>
+
+  <g fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">
+    <rect x="208" y="186" width="64" height="12" rx="6" fill-opacity="0.55"/>
+    <rect x="288" y="186" width="120" height="12" rx="6" fill-opacity="0.28"/>
+    <rect x="208" y="216" width="96" height="12" rx="6" fill-opacity="0.35"/>
+    <rect x="320" y="216" width="150" height="12" rx="6" fill-opacity="0.2"/>
+    <rect x="208" y="246" width="72" height="12" rx="6" fill-opacity="0.45"/>
+    <rect x="296" y="246" width="186" height="12" rx="6" fill-opacity="0.18"/>
+    <rect x="208" y="276" width="120" height="12" rx="6" fill-opacity="0.3"/>
+    <rect x="344" y="276" width="84" height="12" rx="6" fill-opacity="0.16"/>
+  </g>
+
+  <g fill="none" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M560 214l-26 42h22l-14 38 40-50h-22l16-30z"/>
+  </g>
+
+  <g fill="none" stroke="#5eead4" stroke-opacity="0.16" stroke-width="1.4">
+    <circle cx="684" cy="96" r="70"/>
+    <circle cx="684" cy="96" r="100"/>
+  </g>
+</svg>

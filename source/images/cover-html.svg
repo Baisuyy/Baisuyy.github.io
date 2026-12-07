@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="html-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eefaf6"/>
+      <stop offset="0.58" stop-color="#d9f1ea"/>
+      <stop offset="1" stop-color="#faf1e2"/>
+    </linearGradient>
+    <radialGradient id="html-glow" cx="0.82" cy="0.12" r="0.55">
+      <stop offset="0" stop-color="#0e9f8a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0e9f8a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="html-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#0e9f8a" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#html-bg)"/>
+  <rect width="800" height="450" fill="url(#html-dots)"/>
+  <rect width="800" height="450" fill="url(#html-glow)"/>
+
+  <g fill="none" stroke="#0e9f8a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M282 138 196 225l86 87" stroke-width="13" stroke-opacity="0.55"/>
+    <path d="M518 138l86 87-86 87" stroke-width="13" stroke-opacity="0.55"/>
+    <path d="M446 118 354 332" stroke-width="7" stroke-opacity="0.22"/>
+  </g>
+
+  <g fill="#0e9f8a">
+    <rect x="338" y="196" width="124" height="26" rx="13" fill-opacity="0.28"/>
+    <rect x="338" y="234" width="86" height="18" rx="9" fill-opacity="0.18"/>
+    <rect x="338" y="264" width="146" height="18" rx="9" fill-opacity="0.12"/>
+  </g>
+
+  <g fill="#f0b429">
+    <circle cx="646" cy="330" r="6" fill-opacity="0.55"/>
+    <circle cx="672" cy="330" r="6" fill-opacity="0.35"/>
+    <circle cx="698" cy="330" r="6" fill-opacity="0.2"/>
+  </g>
+</svg>

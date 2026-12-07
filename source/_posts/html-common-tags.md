@@ -4,6 +4,8 @@ date: 2026-12-07 10:00:00
 tags: [HTML, 前端基础, 标签]
 categories: [tech]
 description: 按文档骨架、语义结构、文本、列表、媒体、表格、表单等顺序，整理 HTML 常用标签的写法与易错点。
+cover: /images/cover-html.svg
+top_img: /images/banner.svg
 ---
 
 网页的结构由 HTML 定义。本文按「骨架 → 语义结构 → 文本 → 列表 → 媒体 → 表格 → 表单 → 交互」的顺序，整理日常开发中最常用标签的写法与易错点，示例可以直接套用。
