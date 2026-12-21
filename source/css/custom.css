@@ -216,6 +216,33 @@ html[data-theme="dark"] #page-header.nav-fixed #nav {
   box-shadow: 0 8px 20px rgba(0, 0, 0, .16);
 }
 
+/* 移动端代码块横向滑动 */
+#article-container figure.highlight {
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  scrollbar-width: thin;
+}
+
+#article-container figure.highlight > table {
+  width: auto;
+  min-width: max-content;
+}
+
+#article-container figure.highlight td.code,
+#article-container figure.highlight td.code pre,
+#article-container figure.highlight .code pre {
+  overflow: visible !important;
+  white-space: pre !important;
+}
+
+#article-container figure.highlight::-webkit-scrollbar {
+  height: 6px;
+}
+
 /* ---------- 目录 ---------- */
 #card-toc .toc-link.active {
   background: var(--kl-accent-soft);
