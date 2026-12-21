@@ -4,8 +4,8 @@ date: 2026-12-14 11:00:00
 tags: [JavaScript, 设计模式, IIFE]
 categories: [tech]
 description: 讲清工厂模式的使用场景与三种常见形态，并用纯 IIFE 写法实现带私有状态的工厂和模块。
-cover: /images/cover.svg
-top_img: /images/banner.svg
+cover: /images/acg/cover-factory.jpg
+top_img: /images/acg/banner.jpg
 ---
 
 工厂模式和 IIFE 经常一起出现在老项目、工具库和框架源码里：前者负责“怎么创建对象”，后者负责“怎么把实现藏起来”。这篇文章先把工厂模式讲清楚，再给出一版不依赖 `class`、ES Module 和构建工具的纯 IIFE 写法。

@@ -43,11 +43,11 @@ avatar:
   effect: true
 
 disable_top_img: false
-default_top_img: /images/banner.svg
-index_img: /images/banner.svg
-archive_img: /images/banner.svg
-tag_img: /images/banner.svg
-category_img: /images/banner.svg
+default_top_img: /images/acg/banner.jpg
+index_img: /images/acg/banner.jpg
+archive_img: /images/acg/banner.jpg
+tag_img: /images/acg/banner.jpg
+category_img: /images/acg/banner.jpg
 footer_img: false
 
 # 页面背景交给 custom.css 处理
@@ -58,10 +58,10 @@ cover:
   aside_enable: true
   archives_enable: true
   default_cover:
-    - /images/cover.svg
+    - /images/acg/banner.jpg
 
 # 首页
-index_site_info_top: 44%
+index_site_info_top: 22%
 index_top_img_height: 76vh
 
 subtitle:

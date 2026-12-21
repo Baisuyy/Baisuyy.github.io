@@ -4,8 +4,8 @@ date: 2026-12-14 10:00:00
 tags: [JavaScript, 前端基础, 语法]
 categories: [tech]
 description: 梳理 JavaScript 的数据类型、常见运算符、逻辑运算、类型转换、函数、作用域、闭包与常用内置方法，配可运行示例。
-cover: /images/cover.svg
-top_img: /images/banner.svg
+cover: /images/acg/cover-js-basics.jpg
+top_img: /images/acg/banner.jpg
 ---
 
 这篇整理 JavaScript 的语言基础：数据类型、运算符、逻辑运算、类型转换、函数、作用域、闭包、常用内置方法与异步基础。重点不是罗列 API，而是把容易混淆的规则讲清楚，并给出可以直接运行的示例。
